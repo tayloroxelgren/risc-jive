@@ -161,7 +161,7 @@ public class RiscJive{
 
     public static void main(String[] args) throws IOException{
         RiscJive emulator = new RiscJive();
-        emulator.loadBinary("testprograms/fib.bin");
+        emulator.loadBinary(args[0]);
         emulator.decodeInstructions();
         emulator.sendCommands(emulator.decodedInstructions,emulator.instructions);
         emulator.run();
