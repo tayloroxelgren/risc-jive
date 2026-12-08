@@ -12,7 +12,7 @@ javac core/cpu/CpuCore.java core/commands/*.java core/*.java
 
 ## Run
 ```
-java core.RiscJive
+java core.RiscJive inputfile
 ```
 ## Building Test Program
 Navigate to the testprograms directory
