@@ -3,7 +3,7 @@ package core.cpu;
 public class Memory {
     private byte[] memory;
 
-    private static final int DEFAULT_MEMORY_SIZE = 1024;
+    private static final int DEFAULT_MEMORY_SIZE = 32 * 1024;
 
     public Memory() {
         memory = new byte[DEFAULT_MEMORY_SIZE];
